@@ -1,0 +1,7 @@
+build/
+build-cmake/
+captures/*.bmp
+preview.png
+report_preview.png
+*.o
+__pycache__/
